@@ -83,4 +83,11 @@ The dashboard highlights key business metrics:
 
 ### Key Insight
 
-Returns represent only ~2% of transactions but account for ~8.4% of total revenue, indicating that higher-value items are more likely to be returned.
+1. Revenue vs Returns 
+Returns represent ~2% of sold quantity but ~8.4% of revenue, indicating a disproportionate financial impact.
+2. November
+November generated the highest revenue while maintaining a relatively low level of returns.
+3. Return concentration
+Returns were not evenly distributed throughout the year, with January and December showing notably higher return levels.
+
+These patterns suggest that further analysis should focus on the products and periods driving returns and their financial impact.
